@@ -43,6 +43,11 @@ A topic becomes a script, assets, voice-over, subtitles and a draft edit. A pers
 
 I have been collecting empirical market and portfolio data for several months. I periodically recalculate metrics and test hypotheses against the collected observations. [The sample report](https://vanatat.ru/projects/all-in/) demonstrates how the results are presented using fictional figures.
 
+## Try the new projects
+
+- **[RUST RUN](https://github.com/Fanatat/rust-run)** — a driving arcade game. Reach the checkpoint before fuel runs out and upgrade the car between runs. [Play](https://fanatat.github.io/rust-run/).
+- **[TaskFlow](https://github.com/Fanatat/taskflow)** — a team task board. Move cards, discuss work and try the member and admin roles. [Open demo](https://fanatat.github.io/taskflow/).
+
 ## Public code
 
 - [Portfolio website](https://github.com/Fanatat/vanatat-portfolio) — Next.js, TypeScript, static export and browser checks.
