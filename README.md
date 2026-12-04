@@ -27,7 +27,7 @@
 
 ### Отчётность и база знаний
 
-Сценарии n8n собирают статистику игр, состояние сервера и ошибки. Показатели рассчитывает код, модель формулирует сводку по этим числам, а отчёт приходит в Telegram. Для поиска по рабочим документам использую Qdrant и контрольные вопросы для проверки ответов. [Схемы студии](https://github.com/Fanatat/studio-director) · [кейс](https://vanatat.ru/#automation).
+Сценарии n8n собирают статистику игр, состояние сервера и ошибки. Показатели рассчитывает код, модель формулирует сводку по этим числам, а отчёт приходит в Telegram. Для поиска по рабочим документам использую Qdrant и контрольные вопросы для проверки ответов. [Схемы студии](https://github.com/Fanatat/studio-director/tree/main/examples) · [кейс](https://vanatat.ru/#automation).
 
 ### Линда · отбор вакансий
 
@@ -45,9 +45,9 @@
 
 ## Публичный код
 
-- [Сайт-портфолио](https://github.com/Fanatat/lending2) — Next.js, TypeScript, статический экспорт и браузерные проверки.
-- [Объединение записей CRM и 1С](https://github.com/Fanatat/crm-erp-client-merge) — Python, нормализация и дедупликация записей.
-- [Схемы автоматизации студии](https://github.com/Fanatat/studio-director) — процессы n8n и отчётность.
+- [Сайт-портфолио](https://github.com/Fanatat/vanatat-portfolio) — Next.js, TypeScript, статический экспорт и браузерные проверки.
+- [Объединение записей CRM и 1С](https://github.com/Fanatat/crm-erp-client-merge) — Python, нормализация и дедупликация записей, тесты и Docker.
+- [Демо автоматизации студии](https://github.com/Fanatat/studio-director/tree/main/examples) — процессы n8n и отчётность.
 
 В рабочих проектах использую JavaScript, TypeScript, Three.js, Pixi.js, Unity, Python, n8n, Qdrant и Docker. Репозитории действующих систем закрыты. Публичные материалы показывают архитектуру, сценарии и способы проверки.
 
