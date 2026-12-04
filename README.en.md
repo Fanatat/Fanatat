@@ -27,7 +27,7 @@ Between the prototype and the store page, I check saves and platform SDKs, prepa
 
 ### Reporting and knowledge base
 
-n8n workflows collect game metrics, server status and errors. Code calculates the numbers, a model writes a summary based on the results, and the report goes to Telegram. I use Qdrant to retrieve working documents and reference questions to check the answers. [Studio diagrams](https://github.com/Fanatat/studio-director) · [case study](https://vanatat.ru/en/#automation).
+n8n workflows collect game metrics, server status and errors. Code calculates the numbers, a model writes a summary based on the results, and the report goes to Telegram. I use Qdrant to retrieve working documents and reference questions to check the answers. [Studio diagrams](https://github.com/Fanatat/studio-director/tree/main/examples) · [case study](https://vanatat.ru/en/#automation).
 
 ### Linda · job screening
 
@@ -45,9 +45,9 @@ I have been collecting empirical market and portfolio data for several months. I
 
 ## Public code
 
-- [Portfolio website](https://github.com/Fanatat/lending2) — Next.js, TypeScript, static export and browser checks.
-- [CRM and ERP record merge](https://github.com/Fanatat/crm-erp-client-merge) — Python, record normalisation and deduplication.
-- [Studio automation diagrams](https://github.com/Fanatat/studio-director) — n8n workflows and reporting.
+- [Portfolio website](https://github.com/Fanatat/vanatat-portfolio) — Next.js, TypeScript, static export and browser checks.
+- [CRM and ERP record merge](https://github.com/Fanatat/crm-erp-client-merge) — Python, record normalisation, deduplication, tests and Docker.
+- [Studio automation demos](https://github.com/Fanatat/studio-director/tree/main/examples) — n8n workflows and reporting.
 
 My projects use JavaScript, TypeScript, Three.js, Pixi.js, Unity, Python, n8n, Qdrant and Docker. Repositories for systems in operation are private. The public materials show the architecture, workflows and verification approach.
 
