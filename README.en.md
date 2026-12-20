@@ -48,6 +48,7 @@ I have been collecting empirical market and portfolio data for several months. I
 - **[RUST RUN](https://github.com/Fanatat/rust-run)** — a driving arcade game. Reach the checkpoint before fuel runs out and upgrade the car between runs. [Play](https://fanatat.github.io/rust-run/).
 - **[TaskFlow](https://github.com/Fanatat/taskflow)** — a team task board. Move cards, discuss work and try the member and admin roles. [Open demo](https://fanatat.github.io/taskflow/).
 - **[Buyer cabinet](https://github.com/Fanatat/buyer-cabinet)** — an order page for a trading company's customer: processing and payment statuses, matched products, total and a PDF invoice. React and TypeScript, training data. [Open demo](https://fanatat.github.io/buyer-cabinet/).
+- **[In-house sales team or outsourcing](https://github.com/Fanatat/novaskill-sales-dashboard)** — an interactive report for a commercial director (staffing calculation, funnel, workload) and a Telegram bot that writes e-mails into a Google Sheet. TypeScript, Python, training data. [Open demo](https://fanatat.github.io/novaskill-sales-dashboard/).
 
 ## Public code
 

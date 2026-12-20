@@ -48,6 +48,7 @@
 - **[RUST RUN](https://github.com/Fanatat/rust-run)** — автомобильная аркада. Доберитесь до блокпоста, пока есть топливо, и улучшайте машину между заездами. [Играть](https://fanatat.github.io/rust-run/).
 - **[TaskFlow](https://github.com/Fanatat/taskflow)** — доска задач для команды. Перемещайте карточки, обсуждайте работу и сравните права участника и администратора. [Открыть демо](https://fanatat.github.io/taskflow/).
 - **[Кабинет покупателя](https://github.com/Fanatat/buyer-cabinet)** — страница заявки для клиента торговой компании: статусы обработки и оплаты, подобранные товары, итог и счёт в PDF. React и TypeScript, учебные данные. [Открыть демо](https://fanatat.github.io/buyer-cabinet/).
+- **[Отдел продаж: свой или аутсорс](https://github.com/Fanatat/novaskill-sales-dashboard)** — интерактивный отчёт для коммерческого директора (расчёт штата, воронка, нагрузка) и Telegram-бот, который складывает e-mail в Google Таблицу. TypeScript, Python, учебные данные. [Открыть демо](https://fanatat.github.io/novaskill-sales-dashboard/).
 
 ## Публичный код
 
