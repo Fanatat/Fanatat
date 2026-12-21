@@ -4,11 +4,20 @@
 
 I make browser games. I start by asking whether the first move is fun and carry the project through launch and later updates. I build prototypes and releases with AI agents, set the mechanics and sign off on the build that reaches players.
 
-**[Portfolio](https://vanatat.ru/en/) · [Telegram @fanatat](https://t.me/fanatat)**
+**[Game videos](https://vanatat.ru/portfolio/) · [Studio website](https://vanatat.ru/) · [Telegram @fanatat](https://t.me/fanatat)**
+
+<p>
+  <a href="https://vanatat.ru/portfolio/"><img src="https://vanatat.ru/portfolio/media/game7.webp" width="49%" alt="Zombie Land"></a>
+  <a href="https://vanatat.ru/portfolio/"><img src="https://vanatat.ru/portfolio/media/game4-fork1.webp" width="49%" alt="Last Convoy"></a>
+  <a href="https://vanatat.ru/portfolio/"><img src="https://vanatat.ru/portfolio/media/game4.webp" width="49%" alt="Two Fortresses"></a>
+  <a href="https://vanatat.ru/portfolio/"><img src="https://vanatat.ru/portfolio/media/game12-fork1.webp" width="49%" alt="Million Junkyard"></a>
+</p>
+
+The [video page](https://vanatat.ru/portfolio/) shows each game in half a minute, and everything on screen is captured from a live build. The page is in Russian.
 
 ## Studio games
 
-**10 games** are in the VK catalogue and one is in review. Statuses were checked against the studio registry on 4 December 2026. Adventure Poo for Steam is in development.
+**11 games** are in the VK catalogue and two are in review. Statuses were checked against the studio registry on 21 December 2026. Adventure Poo for Steam is in development.
 
 - **Slovokhod** · [play in browser](https://play.vanatat.ru/slovokhod/) · [VK](https://vk.com/app54674073)
 - **Pictures by Numbers** · [play in browser](https://play.vanatat.ru/catnonogram/) · [VK](https://vk.com/app54676906)
@@ -19,6 +28,7 @@ I make browser games. I start by asking whether the first move is fun and carry 
 - **Zombie Land** · [play in browser](https://play.vanatat.ru/game7-vk/) · [VK](https://vk.com/app54810948)
 - **Cop Land** · [play in browser](https://play.vanatat.ru/cop-land/) · [VK](https://vk.com/app54814584)
 - **Little Planets** · [play in browser](https://play.vanatat.ru/game10/) · [VK](https://vk.com/app54860206)
+- **Dungeon d20** · [play in browser](https://play.vanatat.ru/game11/) · [VK](https://vk.com/app54877461)
 - **Cat Tygydyk** · [play in browser](https://play.vanatat.ru/game15/) · [VK](https://vk.com/app54885270)
 
 Between the prototype and the store page, I check saves and platform SDKs, prepare promo footage and take the game through review. After launch, I use game events to decide what to investigate and verify changes in playable builds. Next on the roadmap is a public release journal so players can see what changed from one build to the next.
@@ -27,7 +37,7 @@ Between the prototype and the store page, I check saves and platform SDKs, prepa
 
 ### Reporting and knowledge base
 
-n8n workflows collect game metrics, server status and errors. Code calculates the numbers, a model writes a summary based on the results, and the report goes to Telegram. I use Qdrant to retrieve working documents and reference questions to check the answers. [Studio diagrams](https://github.com/Fanatat/studio-director/tree/main/examples) · [case study](https://vanatat.ru/en/#automation).
+n8n workflows collect game metrics, server status and errors. Code calculates the numbers, a model writes a summary based on the results, and the report goes to Telegram. I use Qdrant to retrieve working documents and reference questions to check the answers. [Studio diagrams](https://github.com/Fanatat/studio-director/tree/main/examples).
 
 ### Linda · job screening
 
@@ -37,11 +47,11 @@ Profile rules and two models filter and score job postings in sequence. A person
 
 ### Media pipeline
 
-A topic becomes a script, assets, voice-over, subtitles and a draft edit. A person decides when to release. [See the process](https://vanatat.ru/projects/content-factory/).
+A topic becomes a script, assets, voice-over, subtitles and a draft edit. A person decides when to release.
 
 ### All in · research in progress
 
-I have been collecting empirical market and portfolio data for several months. I periodically recalculate metrics and test hypotheses against the collected observations. [The sample report](https://vanatat.ru/projects/all-in/) demonstrates how the results are presented using fictional figures.
+I have been collecting empirical market and portfolio data for several months. I periodically recalculate metrics and test hypotheses against the collected observations.
 
 ## Try the new projects
 
@@ -52,10 +62,9 @@ I have been collecting empirical market and portfolio data for several months. I
 
 ## Public code
 
-- [Portfolio website](https://github.com/Fanatat/vanatat-portfolio) — Next.js, TypeScript, static export and browser checks.
 - [CRM and ERP record merge](https://github.com/Fanatat/crm-erp-client-merge) — Python, record normalisation, deduplication, tests and Docker.
 - [Studio automation demos](https://github.com/Fanatat/studio-director/tree/main/examples) — n8n workflows and reporting.
 
 My projects use JavaScript, TypeScript, Three.js, Pixi.js, Unity, Python, n8n, Qdrant and Docker. Repositories for systems in operation are private. The public materials show the architecture, workflows and verification approach.
 
-[Message me on Telegram](https://t.me/fanatat) · [Open the portfolio](https://vanatat.ru/en/)
+[Message me on Telegram](https://t.me/fanatat) · [Watch the game videos](https://vanatat.ru/portfolio/)
