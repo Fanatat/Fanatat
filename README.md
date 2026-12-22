@@ -14,13 +14,13 @@
       <a href="https://fanatat.github.io/marketplace-profit/"><img src="assets/work/marketplace-profit.jpg" alt="Обзор прибыли, выручки и расходов на Ozon и Wildberries"></a>
       <b>Прибыль на Ozon и Wildberries</b><br>
       Показывает, сколько заработано на самом деле и из каких продаж сложилась каждая цифра.<br>
-      <a href="https://fanatat.github.io/marketplace-profit/">Открыть</a> · <a href="https://github.com/Fanatat/marketplace-profit">код</a>
+      <a href="https://fanatat.github.io/marketplace-profit/">Открыть демо</a> · <a href="https://github.com/Fanatat/marketplace-profit">код</a>
     </td>
     <td width="50%" valign="top">
       <a href="https://fanatat.github.io/buyer-cabinet/"><img src="assets/work/buyer-cabinet.jpg" alt="Страница заявки с суммой счёта и списком товаров"></a>
       <b>Кабинет покупателя</b><br>
       Клиент сам видит статус заявки, товары и счёт и не звонит менеджеру.<br>
-      <a href="https://fanatat.github.io/buyer-cabinet/">Открыть</a> · <a href="https://github.com/Fanatat/buyer-cabinet">код</a>
+      <a href="https://fanatat.github.io/buyer-cabinet/">Открыть демо</a> · <a href="https://github.com/Fanatat/buyer-cabinet">код</a>
     </td>
   </tr>
   <tr>
@@ -28,7 +28,7 @@
       <a href="https://fanatat.github.io/novaskill-sales-dashboard/"><img src="assets/work/sales-team.jpg" alt="Отчёт с выводом о переходе на свой отдел продаж"></a>
       <b>Свой отдел продаж или аутсорс</b><br>
       Отчёт считает, сколько нужно менеджеров и где теряются заявки.<br>
-      <a href="https://fanatat.github.io/novaskill-sales-dashboard/">Открыть</a> · <a href="https://github.com/Fanatat/novaskill-sales-dashboard">код</a>
+      <a href="https://fanatat.github.io/novaskill-sales-dashboard/">Открыть демо</a> · <a href="https://github.com/Fanatat/novaskill-sales-dashboard">код</a>
     </td>
     <td width="50%" valign="top">
       <a href="https://fanatat.github.io/studio-director/"><img src="assets/work/n8n.jpg" alt="Карта сценариев n8n: откуда данные и куда уходит результат"></a>
@@ -39,13 +39,11 @@
   </tr>
 </table>
 
-В первых трёх примерах данные вымышленные.
-
 Ещё: [Остатки для Wildberries](https://github.com/Fanatat/wb-stock-sync) · [TaskFlow](https://github.com/Fanatat/taskflow), доска задач для команды · [CRM и 1С без дублей](https://github.com/Fanatat/crm-erp-client-merge) · [TrulaAutoPause](https://github.com/Fanatat/TrulaAutoPause), программа для стримеров под Windows
 
 ## Игры
 
-Моя студия «Пятница» выпустила 11 игр в каталоге ВК, в них сыграли почти 7 000 человек. [Ролики всех игр](https://vanatat.ru/portfolio/), по полминуты каждый.
+Моя студия «Пятница» выпустила 11 игр в каталоге ВК. [Ролики всех игр](https://vanatat.ru/portfolio/), по полминуты каждый.
 
 <p>
   <a href="https://vk.com/app54810948"><img src="https://vanatat.ru/portfolio/media/game7.webp" width="32%" alt="Зомби Ленд"></a>
