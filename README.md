@@ -11,24 +11,24 @@
 <table>
   <tr>
     <td width="50%" valign="top">
+      <a href="https://fanatat.github.io/marketplace-profit/"><img src="assets/work/marketplace-profit.jpg" alt="Обзор прибыли, выручки и расходов на Ozon и Wildberries"></a>
+      <b>Прибыль на Ozon и Wildberries</b><br>
+      Показывает, сколько заработано на самом деле и из каких продаж сложилась каждая цифра.<br>
+      <a href="https://fanatat.github.io/marketplace-profit/">Открыть</a> · <a href="https://github.com/Fanatat/marketplace-profit">код</a>
+    </td>
+    <td width="50%" valign="top">
       <a href="https://fanatat.github.io/buyer-cabinet/"><img src="assets/work/buyer-cabinet.jpg" alt="Страница заявки с суммой счёта и списком товаров"></a>
       <b>Кабинет покупателя</b><br>
       Клиент сам видит статус заявки, товары и счёт и не звонит менеджеру.<br>
       <a href="https://fanatat.github.io/buyer-cabinet/">Открыть</a> · <a href="https://github.com/Fanatat/buyer-cabinet">код</a>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://fanatat.github.io/novaskill-sales-dashboard/"><img src="assets/work/sales-team.jpg" alt="Отчёт с выводом о переходе на свой отдел продаж"></a>
       <b>Свой отдел продаж или аутсорс</b><br>
       Отчёт считает, сколько нужно менеджеров и где теряются заявки.<br>
       <a href="https://fanatat.github.io/novaskill-sales-dashboard/">Открыть</a> · <a href="https://github.com/Fanatat/novaskill-sales-dashboard">код</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Fanatat/wb-stock-sync"><img src="assets/work/wb-stock-sync.jpg" alt="Страница статуса: сколько остатков обновлено и что не прошло"></a>
-      <b>Остатки для Wildberries</b><br>
-      Раз в минуту передаёт остатки со склада и показывает, что не прошло и почему.<br>
-      <a href="https://github.com/Fanatat/wb-stock-sync">Код и демо</a>
     </td>
     <td width="50%" valign="top">
       <a href="https://fanatat.github.io/studio-director/"><img src="assets/work/n8n.jpg" alt="Карта сценариев n8n: откуда данные и куда уходит результат"></a>
@@ -39,9 +39,9 @@
   </tr>
 </table>
 
-Данные в примерах кабинета, отдела продаж и остатков вымышленные.
+В первых трёх примерах данные вымышленные.
 
-Ещё: [TaskFlow](https://github.com/Fanatat/taskflow), доска задач для команды · [CRM и 1С без дублей](https://github.com/Fanatat/crm-erp-client-merge) · [TrulaAutoPause](https://github.com/Fanatat/TrulaAutoPause), программа для стримеров под Windows
+Ещё: [Остатки для Wildberries](https://github.com/Fanatat/wb-stock-sync) · [TaskFlow](https://github.com/Fanatat/taskflow), доска задач для команды · [CRM и 1С без дублей](https://github.com/Fanatat/crm-erp-client-merge) · [TrulaAutoPause](https://github.com/Fanatat/TrulaAutoPause), программа для стримеров под Windows
 
 ## Игры
 
