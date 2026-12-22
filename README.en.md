@@ -4,7 +4,7 @@
 
 **I turn an idea or a routine into a working system within days, and I stay responsible for it after launch.**
 
-**[Message me on Telegram](https://t.me/fanatat)** · [Studio website](https://vanatat.ru/) · [Game videos](https://vanatat.ru/portfolio/)
+**[Message me on Telegram](https://t.me/fanatat)** · [Studio website](https://vanatat.ru/) · [Games](https://vanatat.ru/portfolio/) · [valery@vanatat.ru](mailto:valery@vanatat.ru)
 
 ## See it work
 
@@ -45,16 +45,16 @@ Also: [Stock sync for Wildberries](https://github.com/Fanatat/wb-stock-sync) · 
 
 ## Games
 
-My studio, Friday, has 11 games in the VK catalogue. [Watch the videos](https://vanatat.ru/portfolio/), half a minute each.
+My studio, Friday, has 11 games in the VK catalogue. [Watch and play](https://vanatat.ru/portfolio/).
 
 <p>
-  <a href="https://vk.com/app54810948"><img src="https://vanatat.ru/portfolio/media/game7.webp" width="32%" alt="Zombie Land"></a>
   <a href="https://vk.com/app54817575"><img src="https://vanatat.ru/portfolio/media/game4-fork1.webp" width="32%" alt="Last Convoy"></a>
-  <a href="https://vk.com/app54759696"><img src="https://vanatat.ru/portfolio/media/game4.webp" width="32%" alt="Two Fortresses"></a>
+  <a href="https://vk.com/app54814584"><img src="https://vanatat.ru/portfolio/media/game9.webp" width="32%" alt="Cop Land"></a>
+  <a href="https://vk.com/app54885270"><img src="https://vanatat.ru/portfolio/media/game15.webp" width="32%" alt="Tygydyk Cat"></a>
 </p>
 
 ## How I work
 
-I get to the bottom of the task, build the system with AI agents and check the result myself. Until it works on live data, it isn't done.
+I get to the bottom of the task, brief AI agents (Claude Code, Codex) and check the result myself. My degree is in quality management: criteria first, then testing, then launch. Until it works on live data, it isn't done.
 
 **Have a routine to get rid of or an idea to test? [Message me](https://t.me/fanatat).**
