@@ -48,9 +48,9 @@ Also: [Stock sync for Wildberries](https://github.com/Fanatat/wb-stock-sync) · 
 My studio, Friday, has 11 games in the VK catalogue. [Watch and play](https://vanatat.ru/portfolio/).
 
 <p>
-  <a href="https://vk.com/app54817575"><img src="https://vanatat.ru/portfolio/media/game4-fork1.webp" width="32%" alt="Last Convoy"></a>
-  <a href="https://vk.com/app54814584"><img src="https://vanatat.ru/portfolio/media/game9.webp" width="32%" alt="Cop Land"></a>
-  <a href="https://vk.com/app54885270"><img src="https://vanatat.ru/portfolio/media/game15.webp" width="32%" alt="Tygydyk Cat"></a>
+  <a href="https://vk.com/app54817575"><img src="https://vanatat.ru/portfolio/media/convoy.webp" width="32%" alt="Last Convoy"></a>
+  <a href="https://vk.com/app54814584"><img src="https://vanatat.ru/portfolio/media/cop.webp" width="32%" alt="Cop Land"></a>
+  <a href="https://vk.com/app54885270"><img src="https://vanatat.ru/portfolio/media/tygydyk.webp" width="32%" alt="Tygydyk Cat"></a>
 </p>
 
 ## How I work
