@@ -46,9 +46,9 @@
 Моя студия «Пятница» выпустила 11 игр в каталоге ВК. [Посмотреть ролики и поиграть](https://vanatat.ru/portfolio/).
 
 <p>
-  <a href="https://vk.com/app54817575"><img src="https://vanatat.ru/portfolio/media/game4-fork1.webp" width="32%" alt="Последний конвой"></a>
-  <a href="https://vk.com/app54814584"><img src="https://vanatat.ru/portfolio/media/game9.webp" width="32%" alt="Коп Ленд"></a>
-  <a href="https://vk.com/app54885270"><img src="https://vanatat.ru/portfolio/media/game15.webp" width="32%" alt="Кот Тыгыдык"></a>
+  <a href="https://vk.com/app54817575"><img src="https://vanatat.ru/portfolio/media/convoy.webp" width="32%" alt="Последний конвой"></a>
+  <a href="https://vk.com/app54814584"><img src="https://vanatat.ru/portfolio/media/cop.webp" width="32%" alt="Коп Ленд"></a>
+  <a href="https://vk.com/app54885270"><img src="https://vanatat.ru/portfolio/media/tygydyk.webp" width="32%" alt="Кот Тыгыдык"></a>
 </p>
 
 ## Как работаю
