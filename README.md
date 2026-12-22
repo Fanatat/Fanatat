@@ -4,7 +4,7 @@
 
 **За несколько дней превращаю идею или рутину в работающую систему и отвечаю за неё после запуска.**
 
-**[Написать в Telegram](https://t.me/fanatat)** · [Сайт студии](https://vanatat.ru/) · [Ролики игр](https://vanatat.ru/portfolio/)
+**[Написать в Telegram](https://t.me/fanatat)** · [Сайт студии](https://vanatat.ru/) · [Игры](https://vanatat.ru/portfolio/) · [valery@vanatat.ru](mailto:valery@vanatat.ru)
 
 ## Посмотреть в деле
 
@@ -43,16 +43,16 @@
 
 ## Игры
 
-Моя студия «Пятница» выпустила 11 игр в каталоге ВК. [Ролики всех игр](https://vanatat.ru/portfolio/), по полминуты каждый.
+Моя студия «Пятница» выпустила 11 игр в каталоге ВК. [Посмотреть ролики и поиграть](https://vanatat.ru/portfolio/).
 
 <p>
-  <a href="https://vk.com/app54810948"><img src="https://vanatat.ru/portfolio/media/game7.webp" width="32%" alt="Зомби Ленд"></a>
   <a href="https://vk.com/app54817575"><img src="https://vanatat.ru/portfolio/media/game4-fork1.webp" width="32%" alt="Последний конвой"></a>
-  <a href="https://vk.com/app54759696"><img src="https://vanatat.ru/portfolio/media/game4.webp" width="32%" alt="Две крепости"></a>
+  <a href="https://vk.com/app54814584"><img src="https://vanatat.ru/portfolio/media/game9.webp" width="32%" alt="Коп Ленд"></a>
+  <a href="https://vk.com/app54885270"><img src="https://vanatat.ru/portfolio/media/game15.webp" width="32%" alt="Кот Тыгыдык"></a>
 </p>
 
 ## Как работаю
 
-Разбираюсь в задаче, собираю систему вместе с ИИ-агентами и сам принимаю результат. Пока не работает на живых данных, не сдаю.
+Разбираюсь в задаче, ставлю её ИИ-агентам (Claude Code, Codex) и сам принимаю результат. По образованию я специалист по управлению качеством: сначала критерии, потом проверка, потом запуск. Пока не работает на живых данных, не сдаю.
 
 **Есть рутина, которую пора убрать, или идея, которую надо проверить? [Напишите мне](https://t.me/fanatat).**
