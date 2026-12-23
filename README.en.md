@@ -8,7 +8,7 @@
 
 ## See it work
 
-Demos on made-up data, open in the browser. The interfaces are in Russian.
+These are demos. The first three open in the browser, in Russian.
 
 <table>
   <tr>
