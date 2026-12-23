@@ -4,42 +4,27 @@
 
 **За несколько дней превращаю идею или рутину в работающую систему и отвечаю за неё после запуска.**
 
-**[Написать в Telegram](https://t.me/fanatat)** · [Сайт студии](https://vanatat.ru/) · [Игры](https://vanatat.ru/portfolio/) · [valery@vanatat.ru](mailto:valery@vanatat.ru)
+**[Написать в Telegram](https://t.me/fanatat)** · [Автоматизация](https://vanatat.ru/services/) · [Мои игры](https://vanatat.ru/portfolio/) · [Игры для брендов](https://vanatat.ru/) · [valery@vanatat.ru](mailto:valery@vanatat.ru)
 
 ## Посмотреть в деле
 
-Это демо. Первые три открываются прямо в браузере.
+Нажмите на картинку. Первые три открываются прямо в браузере, данные в них демонстрационные.
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://fanatat.github.io/buyer-cabinet/"><img src="assets/work/buyer-cabinet.jpg" alt="Страница заявки с суммой счёта и списком товаров"></a>
-      <b>Кабинет покупателя</b><br>
-      Клиент сам видит статус заявки, товары и счёт и не звонит менеджеру.<br>
-      <a href="https://fanatat.github.io/buyer-cabinet/">Открыть демо</a> · <a href="https://github.com/Fanatat/buyer-cabinet">код</a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://fanatat.github.io/marketplace-profit/"><img src="assets/work/marketplace-profit.jpg" alt="Обзор прибыли, выручки и расходов на Ozon и Wildberries"></a>
-      <b>Прибыль на Ozon и Wildberries</b><br>
-      Показывает, сколько заработано на самом деле и из каких продаж сложилась каждая цифра.<br>
-      <a href="https://fanatat.github.io/marketplace-profit/">Открыть демо</a> · <a href="https://github.com/Fanatat/marketplace-profit">код</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://fanatat.github.io/studio-director/"><img src="assets/work/n8n.jpg" alt="Карта сценариев n8n: откуда данные и куда уходит результат"></a>
-      <b>Отчёты и база знаний на n8n</b><br>
-      Сценарии собирают цифры, заявки и ответы по документам в Telegram.<br>
-      <a href="https://fanatat.github.io/studio-director/">Открыть схемы</a> · <a href="https://github.com/Fanatat/studio-director">примеры для запуска</a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Fanatat/wb-stock-sync"><img src="assets/work/wb-stock-sync.jpg" alt="Страница статуса: сколько остатков обновлено и что не прошло"></a>
-      <b>Остатки для Wildberries</b><br>
-      Раз в минуту передаёт остатки со склада и показывает, что не прошло и почему.<br>
-      <a href="https://github.com/Fanatat/wb-stock-sync#readme">Запустить за минуту</a> · <a href="https://github.com/Fanatat/wb-stock-sync">код</a>
-    </td>
-  </tr>
-</table>
+<p>
+  <a href="https://fanatat.github.io/buyer-cabinet/"><img src="assets/work/buyer-cabinet.jpg" width="49%" alt="Кабинет покупателя: заявка, счёт и товары"></a>
+  <a href="https://fanatat.github.io/marketplace-profit/"><img src="assets/work/marketplace-profit.jpg" width="49%" alt="Прибыль, выручка и расходы на Ozon и Wildberries"></a>
+</p>
+
+- **Кабинет покупателя.** Клиент сам видит статус заявки, товары и счёт и не звонит менеджеру. [Открыть демо](https://fanatat.github.io/buyer-cabinet/) · [код](https://github.com/Fanatat/buyer-cabinet)
+- **Прибыль на Ozon и Wildberries.** Сколько заработано на самом деле и из каких продаж сложилась каждая цифра. [Открыть демо](https://fanatat.github.io/marketplace-profit/) · [код](https://github.com/Fanatat/marketplace-profit)
+
+<p>
+  <a href="https://fanatat.github.io/studio-director/"><img src="assets/work/n8n.jpg" width="49%" alt="Карта сценариев n8n: откуда данные и куда уходит результат"></a>
+  <a href="https://github.com/Fanatat/wb-stock-sync"><img src="assets/work/wb-stock-sync.jpg" width="49%" alt="Страница статуса: сколько остатков обновлено и что не прошло"></a>
+</p>
+
+- **Отчёты и база знаний на n8n.** Сценарии моей студии для цифр, заявок и ответов по документам. Сводка о сервере приходит мне каждое утро. [Открыть схемы](https://fanatat.github.io/studio-director/) · [примеры для запуска](https://github.com/Fanatat/studio-director)
+- **Остатки для Wildberries.** Раз в минуту передаёт остатки со склада и показывает, что не прошло и почему. [Запустить за минуту](https://github.com/Fanatat/wb-stock-sync#readme) · [код](https://github.com/Fanatat/wb-stock-sync)
 
 Ещё: [TaskFlow](https://github.com/Fanatat/taskflow), доска задач для команды · [CRM и 1С без дублей](https://github.com/Fanatat/crm-erp-client-merge) · [Отдел продаж в цифрах](https://github.com/Fanatat/novaskill-sales-dashboard) · [TrulaAutoPause](https://github.com/Fanatat/TrulaAutoPause), программа для стримеров под Windows
 

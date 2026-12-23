@@ -8,38 +8,23 @@
 
 ## See it work
 
-These are demos. The first three open in the browser, in Russian.
+Click a picture. The first three open in the browser, in Russian, with demo data.
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://fanatat.github.io/buyer-cabinet/"><img src="assets/work/buyer-cabinet.jpg" alt="Order page with the invoice total and item list"></a>
-      <b>Buyer portal</b><br>
-      Customers see their order status, items and invoice without calling a manager.<br>
-      <a href="https://fanatat.github.io/buyer-cabinet/">Open demo</a> · <a href="https://github.com/Fanatat/buyer-cabinet">code</a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://fanatat.github.io/marketplace-profit/"><img src="assets/work/marketplace-profit.jpg" alt="Overview of profit, revenue and costs on Ozon and Wildberries"></a>
-      <b>Profit on Ozon and Wildberries</b><br>
-      Shows what was really earned and which sales make up each figure.<br>
-      <a href="https://fanatat.github.io/marketplace-profit/">Open demo</a> · <a href="https://github.com/Fanatat/marketplace-profit">code</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://fanatat.github.io/studio-director/"><img src="assets/work/n8n.jpg" alt="Map of n8n workflows from data sources to results"></a>
-      <b>Reports and a knowledge base on n8n</b><br>
-      Workflows deliver figures, leads and answers from documents to Telegram.<br>
-      <a href="https://fanatat.github.io/studio-director/">Open the diagrams</a> · <a href="https://github.com/Fanatat/studio-director">runnable examples</a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Fanatat/wb-stock-sync"><img src="assets/work/wb-stock-sync.jpg" alt="Status page: how many stock levels were updated and what failed"></a>
-      <b>Stock sync for Wildberries</b><br>
-      Sends warehouse stock every minute and shows what failed and why.<br>
-      <a href="https://github.com/Fanatat/wb-stock-sync/blob/main/README.en.md">Run it in a minute</a> · <a href="https://github.com/Fanatat/wb-stock-sync">code</a>
-    </td>
-  </tr>
-</table>
+<p>
+  <a href="https://fanatat.github.io/buyer-cabinet/"><img src="assets/work/buyer-cabinet.jpg" width="49%" alt="Buyer portal: order, invoice and items"></a>
+  <a href="https://fanatat.github.io/marketplace-profit/"><img src="assets/work/marketplace-profit.jpg" width="49%" alt="Profit, revenue and costs on Ozon and Wildberries"></a>
+</p>
+
+- **Buyer portal.** Customers see their order status, items and invoice without calling a manager. [Open demo](https://fanatat.github.io/buyer-cabinet/) · [code](https://github.com/Fanatat/buyer-cabinet)
+- **Profit on Ozon and Wildberries.** What was really earned and which sales make up each figure. [Open demo](https://fanatat.github.io/marketplace-profit/) · [code](https://github.com/Fanatat/marketplace-profit)
+
+<p>
+  <a href="https://fanatat.github.io/studio-director/"><img src="assets/work/n8n.jpg" width="49%" alt="Map of n8n workflows from data sources to results"></a>
+  <a href="https://github.com/Fanatat/wb-stock-sync"><img src="assets/work/wb-stock-sync.jpg" width="49%" alt="Status page: how many stock levels were updated and what failed"></a>
+</p>
+
+- **Reports and a knowledge base on n8n.** My studio's workflows for figures, leads and answers from documents. A server summary reaches me every morning. [Open the diagrams](https://fanatat.github.io/studio-director/) · [runnable examples](https://github.com/Fanatat/studio-director)
+- **Stock sync for Wildberries.** Sends warehouse stock every minute and shows what failed and why. [Run it in a minute](https://github.com/Fanatat/wb-stock-sync/blob/main/README.en.md) · [code](https://github.com/Fanatat/wb-stock-sync)
 
 Also: [TaskFlow](https://github.com/Fanatat/taskflow), a team task board · [CRM and ERP deduplication](https://github.com/Fanatat/crm-erp-client-merge) · [Sales team in numbers](https://github.com/Fanatat/novaskill-sales-dashboard) · [TrulaAutoPause](https://github.com/Fanatat/TrulaAutoPause), a Windows app for streamers
 
